@@ -55,6 +55,15 @@ fraud-risk-scoring/
 ├── requirements.txt
 └── README.md
 
+## Data & artifacts
+
+This repo does not track large artifacts (datasets, trained models, generated reports).
+
+To run locally:
+
+1. Download `fraudTrain.csv` and `fraudTest.csv` and place them in `data/raw/`
+2. Run the pipeline commands below to generate `data/processed/`, `models/`, and `reports/`
+
 ## Setup
 
 python -m venv .venv  
